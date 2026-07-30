@@ -1,0 +1,16 @@
+# Keine echten Mitarbeiterdaten in ein öffentliches GitHub-Repository laden!
+*.xlsx
+*.xls
+*.csv
+*.rds
+*.RData
+*.Rhistory
+r_libs/
+.Rproj.user/
+
+# Ausnahmen: Dokumentation und Code bleiben erlaubt
+!README.md
+!README_CONNECT_CLOUD.md
+!00_GENERATE_MANIFEST.R
+!app.R
+!SchulungenDashboard.Rproj
